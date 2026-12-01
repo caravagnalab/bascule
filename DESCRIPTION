@@ -9,14 +9,11 @@ Authors@R: c(
     person("Azad", "Sadr", role=c("aut", "cre"), email="azad.sadr.h@gmail.com"),
     person("Giulio", "Caravagna", role=c("aut"), email="gcaravagn@gmail.com")
     )
-Description: This packages provides the bascule (Bayesian inference and clustering 
-    with mutational signatures and an established catalogue) algorithm to detect 
-    single-nucleotide substituion signatures in cancer. bascule provides a full 
-    Bayesian formulation based on non-negative matrix factorisation, leveraging a 
-    catalogue of known signatures. The tool is specifically developed to detect de 
-    novo mutational signatures of any type (SBS, DBS, IDS, ...) that are different 
-    from the pre-defined reference catalogue and to perform clustering of samples 
-    from all the signature types jointly.
+Description: BASCULE estimates known and de novo mutational signatures from
+    cancer cohorts across multiple mutation types. It uses Bayesian non-negative
+    matrix factorisation to fit exposures to signatures in a reference catalogue
+    and identify additional signatures supported by the data. The model also
+    groups samples by their joint exposure patterns across mutation types.
 License: GPL (>= 3)
 Encoding: UTF-8
 LazyData: true
