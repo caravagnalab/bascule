@@ -1,22 +1,19 @@
-url: https:://caravagnalab.github.io/bascule/
+url: https://caravagnalab.github.io/bascule/
 template:
   bootstrap: 5
-
 repo:
   url:
     home: https:://caravagnalab.github.io/bascule/
-
 reference:
 - title: Perform inference
-  desc:  Functions to fit NMF and clustering.
+  desc: Functions to fit NMF and clustering.
   contents:
   - fit
   - fit_clustering
   - refine_denovo_signatures
   - merge_clusters
-
 - title: Getters
-  desc:  Utility functions to extract attributes.
+  desc: Utility functions to extract attributes.
   contents:
   - get_input
   - get_signames
@@ -29,9 +26,8 @@ reference:
   - get_n_denovo
   - get_n_groups
   - convert_dn_names
-
 - title: Plotting functions
-  desc:  Plotting functions available in the package
+  desc: Plotting functions available in the package
   contents:
   - plot_data
   - plot_signatures
@@ -42,15 +38,13 @@ reference:
   - plot_scores
   - plot_gradient_norms
   - plot_posterior_probs
-
 - title: S3 objects
-  desc:  Print and plot S3 functions
+  desc: Print and plot S3 functions
   contents:
   - print.bascule_obj
   - plot.bascule_obj
-
 - title: Data
-  desc:  Description of datasets available in the package.
+  desc: Description of datasets available in the package.
   contents:
   - COSMIC_sbs
   - COSMIC_sbs_filt
@@ -63,3 +57,54 @@ reference:
   - breast_data
   - skin_metadata
   - skin_fit
+destination: docs
+footer:
+  structure:
+    left:
+    - lab_credit
+    right:
+    - built_with
+  components:
+    lab_credit: Developed by [Cancer Data Science Laboratory](https://www.caravagnalab.org/).
+home:
+  sidebar:
+    structure:
+    - lab_support
+    - links
+    - license
+    - citation
+    - authors
+    - lab_status
+    components:
+      lab_support:
+        title: Help & Support
+        text: '[![Help & Support](https://img.shields.io/badge/Help_%26_Support-Issues-155a76)](https://github.com/caravagnalab/bascule/issues)'
+      lab_status:
+        title: Development status
+        text: 'Lifecycle: not declared
+
+
+          [![pkgdown](https://github.com/caravagnalab/bascule/actions/workflows/pkgdown.yaml/badge.svg?branch=main)](https://github.com/caravagnalab/bascule/actions/workflows/pkgdown.yaml)
+
+
+          [![R CMD check](https://github.com/caravagnalab/bascule/actions/workflows/R-CMD-check.yaml/badge.svg?branch=main)](https://github.com/caravagnalab/bascule/actions/workflows/R-CMD-check.yaml)'
+navbar:
+  structure:
+    left:
+    - intro
+    - reference
+    - articles
+    - news
+  components:
+    intro:
+      text: Get Started
+      href: articles/bascule.html
+    news:
+      text: Changelog
+      href: news/index.html
+authors:
+  sidebar:
+    roles:
+    - aut
+    - cre
+    - ctb

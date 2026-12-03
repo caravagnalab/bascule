@@ -8,3 +8,6 @@ inst/doc
 pkgdown/
 /doc/
 /Meta/
+.ci-library/
+_ci-check/
+_site/

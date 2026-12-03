@@ -2,6 +2,8 @@
 output: github_document
 ---
 
+[![Package CI](https://github.com/caravagnalab/bascule/actions/workflows/package-ci.yaml/badge.svg)](https://github.com/caravagnalab/bascule/actions/workflows/package-ci.yaml)
+
 ```{r, include = FALSE}
 knitr::opts_chunk$set(
   collapse = TRUE,

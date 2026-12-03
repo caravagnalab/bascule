@@ -1,3 +1,4 @@
+[![Package CI](https://github.com/caravagnalab/bascule/actions/workflows/package-ci.yaml/badge.svg)](https://github.com/caravagnalab/bascule/actions/workflows/package-ci.yaml)
 
 # BASCULE <a href="https://caravagnalab.github.io/bascule/"><img src="logo.png" align="right" height="139" /></a>
 
